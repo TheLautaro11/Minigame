@@ -1,2 +1,2 @@
-# Minigame
+# Fuerzas
 Minigame By Kazi company
